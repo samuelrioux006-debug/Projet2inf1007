@@ -1,0 +1,89 @@
+{
+  "nombre_observations": 6826,
+  "cible": "Global_Sales",
+  "categories": {
+    "Platform": [
+      "3DS",
+      "DC",
+      "DS",
+      "GBA",
+      "GC",
+      "PC",
+      "PS",
+      "PS2",
+      "PS3",
+      "PS4",
+      "PSP",
+      "PSV",
+      "Wii",
+      "WiiU",
+      "X360",
+      "XB",
+      "XOne"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Fighting",
+      "Misc",
+      "Platform",
+      "Puzzle",
+      "Racing",
+      "Role-Playing",
+      "Shooter",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "Rating": [
+      "AO",
+      "E",
+      "E10+",
+      "K-A",
+      "M",
+      "RP",
+      "T"
+    ]
+  },
+  "numeriques": {
+    "Year_of_Release": {
+      "min": 1985.0,
+      "max": 2016.0,
+      "mediane": 2007.0
+    },
+    "Critic_Score": {
+      "min": 13.0,
+      "max": 98.0,
+      "mediane": 72.0
+    },
+    "Critic_Count": {
+      "min": 3.0,
+      "max": 113.0,
+      "mediane": 25.0
+    },
+    "User_Score": {
+      "min": 0.5,
+      "max": 9.6,
+      "mediane": 7.5
+    },
+    "User_Count": {
+      "min": 4.0,
+      "max": 10665.0,
+      "mediane": 27.0
+    }
+  },
+  "distribution_cible": {
+    "mediane": 0.29,
+    "q75": 0.75,
+    "q90": 1.71,
+    "moyenne": 0.7774992675065925
+  },
+  "metriques": {
+    "rmse_reference": 1.6494,
+    "r2_reference": -0.0006,
+    "rmse_test": 1.27,
+    "r2_test": 0.4067,
+    "rmse_numpy": 1.27,
+    "r2_numpy": 0.4067
+  }
+}
